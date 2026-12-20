@@ -23,7 +23,7 @@
     "links": {
       "image": "https://raw.githubusercontent.com/SkrubbySkrubInAShrub/nordic-souls-PBR/main/.github/NordicSoulsBanner.png",
       "readme": "https://github.com/SkrubbySkrubInAShrub/nordic-souls-PBR",
-      "download": "https://authored-files.wabbajack.org/Nordic Souls 3 PBR.wabbajack_072bbf60-6e9d-4158-aac3-bf44bfdbd76e",
+      "download": "https://authored-files.wabbajack.org/Nordic Souls 3 PBR.wabbajack_6e44632c-cd66-4e91-a0a7-b01e4b3b1116",
       "machineURL": "NordicSoulsPBR",
       "discordURL": "https://discord.gg/9cRs3KPyuW",
       "websiteURL": "",
@@ -35,17 +35,17 @@
       }
     },
     "download_metadata": {
-      "Hash": "esyJulYJBwU=",
-      "Size": 4925120505,
-      "NumberOfArchives": 2062,
-      "SizeOfArchives": 159618694880,
-      "NumberOfInstalledFiles": 320298,
-      "SizeOfInstalledFiles": 271720983004,
-      "TotalSize": 431339677884
+      "Hash": "QjqcMZkdKro=",
+      "Size": 4456778761,
+      "NumberOfArchives": 2132,
+      "SizeOfArchives": 153277435558,
+      "NumberOfInstalledFiles": 288627,
+      "SizeOfInstalledFiles": 248517285840,
+      "TotalSize": 401794721398
     },
-    "version": "1.6.1",
+    "version": "2.0.0",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-08-27T16:58:22.5874761Z",
+    "dateUpdated": "2026-12-20T15:36:48.6591161Z",
     "repositoryName": ""
   }
 ]
