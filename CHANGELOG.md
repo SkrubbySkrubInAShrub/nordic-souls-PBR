@@ -24,9 +24,67 @@
 
 ## Version 2.0.0
 
-**This update is <!-- TODO: save-safe / probably not save-safe / not save-safe -->.**
+**This update is not save-safe.** Start a new game.
 
-<!-- TODO: write highlights (### Category / - bullet sections) -->
+The second major release of PBR Edition: new weather, trees and grass, Community Shaders 2.0, and a lot of new PBR armor, creatures and clutter. Beyond Skyrim: Bruma has been removed.
+
+### Beyond Skyrim: Bruma Removed
+- Bruma, its assets, its patches and The Halls of Rielle are gone. We asked the community first: 76% of 501 votes were for removing it
+
+### Community Shaders 2.0
+- Updated Community Shaders from 1.8 to 2.0, back on the official releases instead of our custom build
+- Rudy ENB is replaced by Community Shaders' own post-processing, with Skrub's Azure Soul preset
+- New effects: physical sky with volumetric clouds, height fog, auroras, tree wind and improved skin shading
+- The volumetric clouds are the most expensive new effect. If you need more FPS, turn them off first (Physical Sky in the Community Shaders menu). Overcast weather will look much clearer without them
+
+### Weather and Landscape
+- Azurite Weathers III replaces Obsidian Weathers
+- Nature of the Wild Lands (with Nordic Cut) replaces Enhanced Vanilla Trees, with PBR
+- Nahl Frod replaces Freak's Floral Fields as the grass mod, with PBR
+- Grass now also grows on top of many rocks and cliffs
+
+### Sentinel PBR Coverage
+- Many more of Sentinel's armor and weapon variants now have PBR. Several had been left out because they didn't
+- Thalmor (Elven and Glass), Vvardenfell Glass, Gilded Ebony and Orcish Hide sets are now enabled, all with PBR
+- The five Skyforge steel weapons now have PBR in third person and no longer look black
+- Daedric Armor Redone, Yaldabaoth and Race Armor Expansion are now distributed through Sentinel, also with PBR
+
+### Armor and Weapons
+- New armor, all with PBR: Daedric Armor Redone, Naga-Kur, Yaldabaoth, Lastriem, Race Armor Expansion and a redone Companions Wolf Armor
+- New weapons: Dawnguard Arsenal, Excalibur, Severance, Clanbringer, Gilded Remnant and Legionary's spears
+- Cloth physics for many more outfits, including mage robes, College robes, Sons of Skyrim and Realistic Armor
+
+### Creatures and Characters
+- New wolves (Canidae), sabrecats (Felidae) and dragons (Iconic's Dragon Retexture, Majestic Dragons - Beauty), and a PBR vampire lord
+- New looks for Aela, Argis, Elisif, Erandur, Frea, Mjoll, Uthgerd, Harkon and Valerica
+- Removed Karura's Ordinary People Refined and Children of the Wave
+- Reverie replaces BnP as the female skin
+
+### World
+- Added Environs and Evolving Locations: abandoned farms, shacks and other places that change over time
+- Added Unmarked Locations Pack and Eastern Dwemer Towers of Solstheim
+- More clutter and food with PBR: Skyrim Food Expansion, Oui Oui Baguette, Ignoble Beds, TMD Winery and Praedy's Soul Gems
+
+### Gameplay
+- Lawless bandits, Madmen Forsworn, Dragon Cult draugr and dragon priests now use the current Adamant and Hand to Hand perks
+- Fewer level 1 bandits when you are high level, and fewer enemies far above your level
+- Rebalanced the new unique weapons to fit their tier
+- Added a swimming overhaul and diving
+
+### Interface
+- New main menu, Character Menu and Custom Skills Menu
+- Reticle Arcs replaces Casting Bar and Oxygen Meter
+- Removed Description Framework and its item descriptions
+
+### Fixes
+- Should fix crashes when choosing dialogue options and when leaving Embershade Mine
+- Should fix black female faces in character creation
+- Fixed mismatched or broken faces on many NPCs
+- Fixed the female vampire lord's mismatched body and missing textures
+- Masterwork's unique items have their correct enchantments again
+- Neloth now sells Lost Arcana's tomes
+- Fixed the small floating bar on the ground in first person
+- Fixed quiet dialogue, lanterns hanging from nothing, and the repeated aTweaks message
 
 ### Summary
 - **Added:** 359 mods
