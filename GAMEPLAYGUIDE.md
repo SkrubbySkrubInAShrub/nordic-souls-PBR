@@ -101,7 +101,7 @@ By default, the dodge style is set to step dodge. If you want to switch to a rol
 - [Diplomatic Dragons](https://www.nexusmods.com/skyrimspecialedition/mods/70803) will delay dragon attacks until after Sahloknir is dead.
 - [The Dragon Cult - Priesthood](https://www.nexusmods.com/skyrimspecialedition/mods/92794) adds a Dragon Priest skill tree.
 - [Wheeler](https://www.nexusmods.com/skyrimspecialedition/mods/97345) is a UI mod that adds a quick action wheel. Press `G`. The mod page has instructions for use, they haven't been modified for the list. If you experience issues with Wheeler (as in crashing or invisible/deleted wheels), open dMenu with `HOME`, find Wheeler's config, and reset all wheels.
-- There is a lot more. Take a look at the [load order](https://loadorderlibrary.com/lists/nordic-souls).
+- There is a lot more. Take a look at the [load order](https://loadorderlibrary.com/lists/nordic-souls-3-0-1-pbr-edition).
 
 </details>
 
