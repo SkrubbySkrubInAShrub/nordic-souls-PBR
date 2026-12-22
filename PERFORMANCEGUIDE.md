@@ -120,14 +120,14 @@ alleviate it.
 
 ### Grass `[GPU / VRAM]`
 
-This list uses **Freak's Floral Fields (FFF)**, a relatively demanding grass mod. Swapping it out
-for a lighter alternative can recover a significant amount of performance. A more detailed guide
+This list uses **Nahl Frod**, a 3D grass overhaul. Swapping it out for a lighter alternative can
+recover performance. A more detailed guide
 will be published in the future; the steps below outline the process at a high level.
 
-1. Note the position of FFF in your load order.
+1. Note the position of Nahl Frod in your load order.
 2. Install a new grass mod and its requirements.
-3. Place the new `.esp` files adjacent to FFF's grass mod entries.
-4. Disable FFF. If the new grass mod includes DLC areas (Solstheim, Soul Cairn), disable those
+3. Place the new `.esp` files adjacent to Nahl Frod's entries.
+4. Disable Nahl Frod. If the new grass mod includes DLC areas (Solstheim, Soul Cairn), disable those
    plugins as well.
 5. Disable the **NS PBR - Grass Cache** mod.
 6. In MO2, open the **Tools** menu (the puzzle icon) and select **Precache Grass**. This process
