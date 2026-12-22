@@ -15,11 +15,29 @@
 
 ## Contents
 
+- [Version 2.0.0](#version-200)
 - [Version 1.6.1](#version-161)
 - [Version 1.6.0](#version-160)
 - [Version 1.5.0](#version-150)
 - [Version 1.3.1](#version-131) a.k.a. 1.4.0
 - [Version 1.3.0](#version-130)
+
+## Version 2.0.0
+
+**This update is <!-- TODO: save-safe / probably not save-safe / not save-safe -->.**
+
+<!-- TODO: write highlights (### Category / - bullet sections) -->
+
+### Summary
+- **Added:** 359 mods
+- **Removed:** 225 mods
+- **Updated:** 310 mods
+
+### Detailed Reports
+- [Full changelog](changelog/v2.0.0/changelog.md) — complete added/removed/updated mod lists
+- [Diff report](https://skrubbyskrubinashrub.github.io/nordic-souls-PBR/changelog/v2.0.0/diff.html) — full modlist diff
+- [Coverage report](https://skrubbyskrubinashrub.github.io/nordic-souls-PBR/changelog/v2.0.0/coverage.html) — coverage details
+- [Load order](loadorder/v2.0.0/) — load order, modlist, plugin groups, and plugins files
 
 ## Version 1.6.1
 
