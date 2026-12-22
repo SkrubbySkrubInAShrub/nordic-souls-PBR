@@ -49700,28 +49700,6 @@
     "active": false
   },
   {
-    "id": 89649,
-    "type": "mod",
-    "separatorName": "Gamepad Support",
-    "modName": "Meteor Classic Controlmap",
-    "displayName": "Meteor Classic Controlmap",
-    "plugins": [],
-    "general": {
-      "modid": "89649",
-      "version": "d2025.9.1.0",
-      "newestVersion": "f1.02",
-      "category": "\"-1,\"",
-      "installationFile": "D:/local mods/Meteor Classic Controlmap (Gamepad and Keyboard).7z"
-    },
-    "installed": {
-      "size": 0,
-      "files": []
-    },
-    "order": 1864,
-    "tags": [],
-    "active": false
-  },
-  {
     "id": null,
     "type": "separator",
     "separatorName": "Widescreen Support",
@@ -49730,7 +49708,7 @@
     "plugins": [],
     "general": {},
     "installed": {},
-    "order": 1865,
+    "order": 1864,
     "tags": [],
     "active": true
   },
@@ -49752,7 +49730,7 @@
       "size": 0,
       "files": []
     },
-    "order": 1866,
+    "order": 1865,
     "tags": [],
     "active": false
   },
@@ -49774,7 +49752,7 @@
       "size": 0,
       "files": []
     },
-    "order": 1867,
+    "order": 1866,
     "tags": [],
     "active": false
   },
@@ -49796,7 +49774,7 @@
       "size": 0,
       "files": []
     },
-    "order": 1868,
+    "order": 1867,
     "tags": [],
     "active": false
   },
@@ -49818,7 +49796,7 @@
       "size": 0,
       "files": []
     },
-    "order": 1869,
+    "order": 1868,
     "tags": [],
     "active": false
   },
@@ -49845,7 +49823,7 @@
         }
       ]
     },
-    "order": 1870,
+    "order": 1869,
     "tags": [],
     "active": false
   },
@@ -49867,7 +49845,7 @@
       "size": 0,
       "files": []
     },
-    "order": 1871,
+    "order": 1870,
     "tags": [],
     "active": false
   },
@@ -49880,7 +49858,7 @@
     "plugins": [],
     "general": {},
     "installed": {},
-    "order": 1872,
+    "order": 1871,
     "tags": [],
     "active": true
   },
@@ -49893,7 +49871,7 @@
     "plugins": [],
     "general": {},
     "installed": {},
-    "order": 1873,
+    "order": 1872,
     "tags": [],
     "active": true
   }

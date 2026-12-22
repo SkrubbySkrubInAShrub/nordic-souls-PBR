@@ -96,7 +96,7 @@ A more in-depth look at the mods used can be found in the [gameplay guide](https
 
 The list is a performance heavy fork of Nordic Souls, therefore expect to have lower fps. The main bottleneck is VRAM, which is why 10GB is the minimum at 1080p. Refer to the [performance section](#performance-tweaks) for more information. Use of upscaling and frame-generation is strongly recommended.
 
-The Nordic Souls installation requires a total of ~386 GB. This is broken down into a ~148 GB download size and a ~238 GB installation size. Keep in mind that Wabbajack requires around 30 GB of extra space on your main drive for temporary and working files during installation, which is roughly accounted for in the UI.
+The Nordic Souls installation requires a total of ~374 GB. This is broken down into a ~143 GB download size and a ~231 GB installation size. Keep in mind that Wabbajack requires around 30 GB of extra space on your main drive for temporary and working files during installation, which is roughly accounted for in the UI.
 
 > [!TIP]
 > If the space requirement is uncomfortable, remember that you can delete downloads once the list is successfully installed. You can also set your download location to a different drive than the installation location; more on that later.
